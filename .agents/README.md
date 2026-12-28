@@ -1,14 +1,12 @@
 ## フォルダ階層
 
 ```
-├── AGENTS.md                               # シンボルデータとアプリケーションの仕様
-├── apps
-│   └── symbol-editor                       # アプリケーション
+├── AGENTS.md                               # アプリケーションの仕様
 └── .agents
     ├── contexts
-    │   ├── archives                        # 過去分のセッションのコンテキストのアーカイブ(YYYY-MM-DD.md 形式で保存。AI側からの参照は不要)
+    │   ├── archives                       # 過去分のセッションのコンテキストのアーカイブ(YYYY-MM-DD.md 形式で保存。AI側からの参照は不要)
     │   │   └── YYYY-MM-DD.md
-    │   └── progress.md                     # 現在のセッションのコンテキスト
+    │   └── progress.md                    # 現在のセッションのコンテキスト
     └── README.md                           # このファイル
 ```
 
