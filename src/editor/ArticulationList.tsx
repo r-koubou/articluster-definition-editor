@@ -11,6 +11,7 @@ import {
   NativeSelectOption,
 } from '@/components/ui/native-select';
 import { ExtraEditButton } from '@/editor/ExtraEditButton';
+import { Pane } from '@/editor/Pane';
 import { getSelectedGroup } from '@/editor/state';
 import type { EditorAction, EditorState } from '@/editor/state';
 
@@ -35,7 +36,7 @@ export function ArticulationList({ state, dispatch }: ArticulationListProps) {
   };
 
   return (
-    <section aria-label="Articulations" className="flex h-full flex-col">
+    <Pane title="Articulations" className="h-full">
       <div className="flex flex-col gap-2 border-b p-3">
         <div className="flex items-center gap-1">
           <Label htmlFor={`${id}-group`} className="w-14 shrink-0">
@@ -59,7 +60,6 @@ export function ArticulationList({ state, dispatch }: ArticulationListProps) {
             ))}
           </NativeSelect>
           <Button
-            variant="outline"
             size="icon-sm"
             aria-label="Add group"
             onClick={() => {
@@ -163,6 +163,6 @@ export function ArticulationList({ state, dispatch }: ArticulationListProps) {
           Inherit MIDI messages from previous
         </Label>
       </div>
-    </section>
+    </Pane>
   );
 }

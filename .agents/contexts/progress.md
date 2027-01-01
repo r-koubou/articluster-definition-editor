@@ -1,4 +1,4 @@
-# 現在の状態（2027-01-01 23:47 更新）
+# 現在の状態（2027-01-02 00:18 更新）
 
 ## 現状
 
@@ -10,11 +10,14 @@
   - `src/App.tsx` が状態を持ち、各部品へ渡す
 - ステップ4の実装が完了。PWA のマニフェスト（`public/app.webmanifest`）と README を追加し、ビルドコマンドを決定
   - ArticulationMappingFiles の354件すべてで、現行版と新版の保存結果が同じ内容になることを確認済み
+- 配色は shadcn/ui の Base Color が Mist、Theme が Cyan。追加や編集のボタンはプライマリーカラーで、New と Load だけ枠線のみ
+- 画面は General、Articulations、Articulation Edit の3つのペインで、見出しは共通の `src/editor/Pane.tsx` を使う
 - コマンド: `pnpm dev` / `pnpm build`（出力先は `dist`） / `pnpm test` / `pnpm lint` / `pnpm format`
 
 ## 未完了
 
-- `refactor/refine` を `main` へマージして公開する
+- UI などの調整（人間からの依頼に応じて対応中）
+- `refactor/refine` を `main` へマージして公開する（人間の指示があるまで PR は作らない）
 
 ## 重要な判断・制約（なぜそうなっているか）
 

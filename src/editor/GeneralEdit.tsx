@@ -5,6 +5,7 @@ import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import type { UniversalDefinition } from '@/definition/model';
 import { ExtraEditButton } from '@/editor/ExtraEditButton';
+import { Pane } from '@/editor/Pane';
 import type { EditorAction } from '@/editor/state';
 
 const TEXT_FIELDS = [
@@ -26,8 +27,8 @@ export function GeneralEdit({ definition, dispatch }: GeneralEditProps) {
     dispatch({ type: 'updateDefinition', changes });
 
   return (
-    <section aria-label="General" className="border-b p-4">
-      <div className="grid gap-x-6 gap-y-3 md:grid-cols-2">
+    <Pane title="General" className="shrink-0 border-b">
+      <div className="grid p-4 gap-x-6 gap-y-3 md:grid-cols-2">
         {TEXT_FIELDS.map(({ name, label }) => (
           <div key={name} className="flex items-center gap-2">
             <Label htmlFor={`${id}-${name}`} className="w-28 shrink-0">
@@ -61,6 +62,6 @@ export function GeneralEdit({ definition, dispatch }: GeneralEditProps) {
           />
         </div>
       </div>
-    </section>
+    </Pane>
   );
 }
