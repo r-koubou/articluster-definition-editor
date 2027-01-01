@@ -33,11 +33,7 @@ export function ExtraEditButton({
   return (
     <Dialog>
       <DialogTrigger asChild>
-        <Button
-          variant="outline"
-          size="sm"
-          aria-label={`Edit extra of ${target}`}
-        >
+        <Button size="sm" aria-label={`Edit extra of ${target}`}>
           Edit{entries.length > 0 && ` (${entries.length})`}
         </Button>
       </DialogTrigger>
@@ -77,7 +73,6 @@ export function ExtraEditButton({
           ))}
         </ul>
         <Button
-          variant="outline"
           className="justify-self-start"
           onClick={() =>
             onChange([...entries, { key: createKey(entries), value: '' }])
